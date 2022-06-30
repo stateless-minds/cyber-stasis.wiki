@@ -2,7 +2,7 @@
 
 * A social contract for unconditional global cooperation backed by the technology that makes it possible
 * Resource based
-* Commons good
+* Common goods
 * Decentralized and flat
 * P2P
 * Based on usage
