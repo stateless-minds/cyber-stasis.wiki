@@ -3,7 +3,7 @@
 * A social contract for unconditional global cooperation backed by the technology that makes it possible
 * Resource based
 * Common goods
-* Decentralized and flat interactions
+* Decentralized and flat direct interactions
 * P2P communication
 * Feedback loop based on supply and demand informs everyone what, when and how much of it needs to be produced
 * Free choice - everyone can voluntarily pick up a demand request and supply it based on interest, passion and qualification
